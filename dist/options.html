@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Statement Tracker Settings</h1>
+
+    <form id="options-form">
+      <label for="api-url">API Base URL</label>
+      <input type="url" id="api-url" placeholder="http://localhost:8000" />
+      <p class="hint">The StatementTracking API endpoint. No trailing slash.</p>
+
+      <label for="api-key">API Key <span class="optional">(optional)</span></label>
+      <input type="text" id="api-key" placeholder="Leave blank if none" />
+      <p class="hint">Sent as a Bearer token if provided.</p>
+
+      <div class="actions">
+        <button type="submit" class="btn-primary">Save</button>
+        <button type="button" id="btn-test" class="btn-secondary">Test Connection</button>
+      </div>
+
+      <p id="status-msg" class="status-msg hidden"></p>
+    </form>
+  </div>
+
+  <script src="options.js" type="module"></script>
+</body>
+</html>
